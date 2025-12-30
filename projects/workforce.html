@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>[Experience]Workforce</title>
+
+  <!-- index.html과 CSS 완전히 동일 -->
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      max-width: 800px;
+      margin: 60px auto;
+      line-height: 1.6;
+      color: #222;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .header h1 {
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #666;
+      text-align: center;
+    }
+
+    h2 {
+      margin-top: 40px;
+      margin-left: 10px;
+      font-size: 17px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .section-title {
+      margin-top: 48px;
+      margin-bottom: 6px;
+      margin-left: 6px;
+      font-size: 18px;
+      font-weight: 600;
+      color: #222;
+    }
+
+    .section-divider {
+      width: 100%;
+      height: 2px;
+      background-color: #e2e2e2;
+      margin: 1px 0 2px 0;
+    }
+
+    .cv-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .cv-row .left {
+      margin-left: 6px;
+      max-width: 75%;
+    }
+
+    .strong {
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .italic {
+      font-style: italic;
+      color: #555;
+      font-size: 15px;
+    }
+
+    /* 🔹 bullet (index와 동일) */
+    .cv-bullets {
+      margin: 8px 0 0 12px;
+      padding-left: 18px;
+      max-width: 100%;
+    }
+
+    .cv-bullets li {
+      font-style: italic;
+      color: #555;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .cv-link {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .cv-link:hover {
+      color: #000;
+    }
+
+    .company-link {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .company-link:hover {
+      text-decoration: underline;
+    }
+
+    .back-link {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .back-link a {
+      color: #555;
+      text-decoration: none;
+    }
+
+    .back-link a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Workforce</h1>
+  <p class="subtitle">
+    Dec.2024 - Present
+  </p>
+</div>
+
+<!-- OVERVIEW -->
+<h2 class="section-title">Overview</h2>
+<div class="section-divider"></div>
+
+<div class="cv-row desc-row">
+    <ul class="cv-bullets">
+        <li>
+            Diatoz의 Workforce 프레임워크를 기반으로, 
+            회사 전반의 소프트웨어·하드웨어·펌웨어 업무를 
+            통합 관리하기 위해 커스터마이징된 
+            전용 Jira 유사 플랫폼이다.
+        </li>
+        <li>
+            분산되어 있던 업무 요청·이슈·개발 과정을 하나의 시스템으로 관리하고, 
+            조직 간 협업 효율과 운영 가시성을 높이는 것을 목표로 했다.
+        </li>
+    </ul>
+</div>
+
+<!-- DESCRIPTION -->
+<h2 class="section-title">Description</h2>
+<div class="section-divider"></div>
+<div class="cv-row desc-row">
+    <ul class="cv-bullets">
+        <li>
+            기존에는 부서별로 서로 다른 도구(메일, Redmine 등)를 사용해 업무를 관리하고 있었으며, 이로 인해 업무 이력 추적, 우선순위 조정, 진행 상황 공유에 큰 비효율이 발생하고 있었다.
+        </li>
+        <li>
+            Workforce는 이러한 문제를 해결하기 위해 업무 흐름을 표준화하고, 내부 환경에 맞게 최적화된 관리 플랫폼으로 기획되었다.<br>(요청 → 처리 → 완료까지의 흐름을 일관된 구조로 관리)
+        </li>
+    </ul>
+</div>
+
+<!-- ROLE -->
+<h2 class="section-title">Role</h2>
+<div class="section-divider"></div>
+<div class="cv-row desc-row">
+    <ul class="cv-bullets">
+        <li>
+            프로젝트 기획 및 전체 구조 설계 주도
+        </li>
+        <li>
+            요구사항 분석 및 기능 정의
+        </li>
+        <li>
+            회사 업무 프로세스에 맞춘 플랫폼 요구사항 정의
+        </li>
+        <li>
+            Diatoz 인도 개발팀과 협업
+        </li>
+        <li>
+            AI 기반 자동화 기능 도입을 위한 PoC 설계 및 검증 <a href = "ai-automation-poc.html">(관련 프로젝트)</a>
+        </li>
+    </ul>
+</div>
+
+
+<!-- AS-IS -> TO-BE 성과 -->
+<h2 class="section-title">Workflow Transformation</h2>
+<div class="section-divider"></div>
+<div class="as-is-to-be">
+    <div class="row">
+<br>
+    <div class="label">AS-IS</div>
+    <ul class="cv-bullets">
+        <li>업무 요청 및 진행 현황이 여러 도구에 분산되어 관리됨 (Redmine, 이메일 등)</li>
+        <li>진행 상태 및 담당자 파악이 어려움</li>
+        <li>업무 이력 관리 및 재사용이 제한적</li>
+    </ul>
+    </div>
+<br>
+    <div class="row">
+    <div class="label">TO-BE</div>
+    <ul class="cv-bullets">
+        <li>업무 요청 및 이슈를 단일 플랫폼에서 관리</li>
+        <li>업무 상태·우선순위·담당자 가시성 확보</li>
+        <li>프로젝트별·유형별 업무 이력 축적 가능</li>
+    </ul>
+    </div>
+    </div>
+
+
+<!-- 결과물 -->
+<h2 class="section-title">Results</h2>
+<div class="section-divider"></div>
+<div class="cv-row desc-row">
+    <ul class="cv-bullets">
+        <li>
+            Helpdesk를 통해 업무 요청 및 이슈를 단일 창구로 통합하여 관리 <br>
+            <img src="/assets/imgs/workforce_1.png" alt="Workforce Helpdesk" style="max-width: 100%; height: auto;" />
+        </li>
+        <br>
+        <li>
+            Two-dimensional 리포팅 위젯을 활용해 팀 리더·팀원·부서별 역할에 맞는 업무 상태와 우선순위를 유연하게 파악 가능
+        </li>
+        <br>
+        <li>
+            프로젝트 및 업무 유형별 이력을 구조적으로 축적하여, 테스트 케이스 등 기존 산출물을 이후 검증·테스트 과정에서 재사용 가능
+        </li>
+    </ul>
+</div>
+
+
+<!-- BACK -->
+<div class="back-link">
+  <a href="/index.html">← Back to Resume</a>
+</div>
+
+</body>
+</html>

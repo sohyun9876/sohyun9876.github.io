@@ -1,16 +1,321 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Sohyun Kim - CV</title>
+  <meta charset="UTF-8" />
+  <title>Sohyun Kim - Resume</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      max-width: 800px;
+      margin: 60px auto;
+      line-height: 1.6;
+      color: #222;
+    }
+
+    /* === Header === */
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .header h1 {
+      margin-bottom: 10px;
+    }
+    .contact {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 14px;
+    }
+
+    .contact a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #222;
+    text-decoration: none;
+    }
+
+    .contact img {
+    width: 16px;
+    height: 16px;
+    }
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* Section title */
+    h2 {
+    margin-top: 40px;
+    margin-left: 10px;          /* 왼쪽 쏠림 완화 */
+    font-size: 17px;
+    font-weight: 600;
+    color: #333;
+    }
+
+    /* CV item */
+    .cv-item {
+    margin-top: 14px;
+    }
+
+    /* Title row: name (left) + year (right) */
+    .cv-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 15px;
+    }
+
+    .cv-title .name {
+    font-weight: 400;
+    margin-left: 6px;
+    }
+
+    .cv-title .year {
+    font-size: 12px;
+    color: #777;
+    white-space: nowrap;
+    margin-right: 6px;  
+    font-style: italic;
+    }
+
+    /* Description */
+    .cv-desc {
+    margin-top: 4px;
+    margin-left: 1px;
+    font-size: 14px;
+    color: #555;
+    }
+
+    .section-title {
+    margin-top: 48px;
+    margin-bottom: 6px;
+    margin-left: 6px;        /* 살짝 안쪽 */
+    font-size: 18px;
+    font-weight: 600;
+    color: #222;
+    }
+
+    .section-divider {
+    width: 100%;             /* 본문 폭 전체 */
+    height: 2px;             /* ← 두께 핵심 */
+    background-color: #e2e2e2;
+    margin: 1px 0 2px 0;   /* 제목-본문 간격 */
+    }
+
+    .section-title.with-icon {
+    display: flex;
+    align-items: center;
+    gap: 8px;              /* 아이콘-텍스트 간격 */
+    }
+
+    .section-title.with-icon img {
+    width: 18px;           /* CV 기준 적당 */
+    height: 18px;
+    opacity: 0.8;          /* 너무 튀지 않게 */
+    }
+
+    .cv-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    }
+
+    .cv-row .left {
+    margin-left: 6px; 
+    max-width: 75%;
+    }
+
+    .cv-row .right {
+    font-size: 13px;
+    color: #555;
+    margin-right: 6px;
+    white-space: nowrap;
+    }
+
+    /* text styles */
+    .strong {
+    font-weight: 600;
+    font-size: 15px;
+    }
+
+    .italic {
+    font-style: italic;
+    color: #555;
+    font-size: 15px;
+    }
+    .bullet::before {
+    content: "•";
+    margin-right: 6px;
+    color: #444;
+    }
+    .desc-row .left.bullet {
+    padding-left: 18px;     /* bullet 공간 확보 */
+    text-indent: -18px;     /* 첫 줄만 앞으로 당김 */
+    }
+
+    .desc-row {
+    display: block;        /* flex 해제 */
+    }
+
+    .desc-row .left {
+    max-width: 100%;       /* 전체 폭 사용 */
+    }
+
+    .cv-bullets {
+    margin: 4px 0 0 6px;   /* 기존 left 정렬 유지 */
+    padding-left: 18px;   /* bullet 위치 */
+    max-width: 100%;
+    }
+
+    .cv-bullets li {
+    font-style: italic;
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+    }
+    .cv-link {
+    color: inherit;              /* 텍스트 색 유지 */
+    text-decoration: underline;  /* 밑줄 */
+    text-underline-offset: 2px;  /* 밑줄 살짝 아래 */
+    }
+
+    .cv-link:hover {
+    color: #000;                 /* hover 시만 살짝 강조 */
+    }
+
+    .company-link {
+    color: inherit;          /* 기존 텍스트 색 그대로 */
+    text-decoration: none;   /* 밑줄 제거 */
+    }
+
+    .company-link:hover {
+    text-decoration: underline;  /* hover 시만 선택적으로 */
+    }
+
+
+
+
+    ul {
+      padding-left: 20px;
+    }
+  </style>
 </head>
 <body>
 
-<h1>Sohyun Kim</h1>
 
-<p>
-  <a href="/projects/workforce.html">Workforce Automation PoC</a>
-</p>
+<!-- HEADER -->
+<div class="header">
+    <h1>Sohyun Kim</h1>
+    <div class="contact">
+    <a href="mailto:ksohyun76@gmail.com">
+        <img src="/assets/icons/email.png" alt="Email" />
+    </a>
+
+    <a href="https://github.com/sohyun76" target="_blank">
+    <img src="/assets/icons/github.png" alt="GitHub" />
+    </a>
+
+    <a href="tel:+821053292046">
+    <img src="/assets/icons/phone.png" alt="Phone" />
+    </a>
+
+
+    </div>
+
+</div>
+
+<!-- EXPERIENCE -->
+<h2 class="section-title with-icon">
+  <img src="/assets/icons/experience.png" alt="Experience" />
+  Experience
+</h2>
+<div class="section-divider"></div>
+
+<div class="cv-item experience-item">
+     <!--
+        회사 전반의 소프트웨어·하드웨어·펌웨어 업무를 통합 관리하기 위한 내부 Jira 유사 플랫폼(Workforce)의 기획 및 구축을 주도하고, AI 기반 자동화 PoC를 병행하여 기능 확장 가능성을 검증함.
+        협력 업체와의 연계를 위해 API 명세서를 작성·공유하고 제공된 API를 검증하여, 매장 재고(out-of-stock) 현황의 실시간 조회 환경을 개선함.    
+    -->
+    <div class="cv-row">
+        <a href="https://www.solum-group.co.kr/" target="_blank" class="company-link">SoluM</a>
+        <span class="right">Yongin, Korea</span>
+    </div>
+
+    <!-- 2nd row -->
+    <div class="cv-row">
+        <span class="left italic">App G Development Engineer in ESL</span>
+        <span class="right italic">Dec. 2024 – Present</span>
+    </div>
+
+    <!-- 3rd row (description, SAME CSS) -->
+    <div class="cv-row desc-row">
+    <ul class="cv-bullets">
+    <li>
+        Led the planning and development of an internal Jira-like platform (<a href="/projects/workforce.html" class="cv-link">Workforce</a>) to unify company-wide software,
+        hardware, and firmware task management, while conducting an <a href="/projects/ai-automation-poc.html" class="cv-link">AI-driven automation PoC</a>.
+    </li>
+    <li>
+        Defined and validated API specifications with external partners to improve real-time inventory (out-of-stock)
+        visibility.
+    </li>
+    </ul>
+    </div>
+
+</div>
+
+
+<!-- EDUCATION -->
+<h2 class="section-title with-icon">
+  <img src="/assets/icons/education.png" alt="Education" />
+  Education
+</h2>
+<div class="section-divider"></div>
+
+<div class="cv-item education-item">
+  <!-- 1st row: University + Location -->
+  <div class="cv-row">
+    <span class="left strong">
+      Sungkyunkwan University (SKKU)
+    </span>
+    <span class="right">
+      Suwon, Korea
+    </span>
+  </div>
+
+  <!-- 2nd row: Degree/Major + Period -->
+  <div class="cv-row">
+    <span class="left italic">
+      Master of Science in Software Engineering
+    </span>
+    <span class="right italic">
+      Feb.2022 – Feb.2024
+    </span>
+  </div>
+</div>
+
+<div class="cv-item education-item">
+    <div class="cv-row">
+    <span class="left strong">
+        Duksung University
+    </span>
+    <span class="right">
+        Seoul, Korea
+    </span>
+    </div>
+
+    <div class="cv-row">
+    <span class="left italic">
+        Bachelor of Science in IT Media Engineering
+    </span>
+    <span class="right italic">
+        Mar.2018 – Feb.2022
+    </span>
+    </div>
+</div>
+
+
+
 
 </body>
 </html>
